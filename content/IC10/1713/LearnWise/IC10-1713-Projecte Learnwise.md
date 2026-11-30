@@ -525,3 +525,5 @@ Prepareu una presentació per a compartir amb els altres grups la vostra experi�
 ## Projectes 2026-27
 
 - [[IC10-1713-Projecte Learnwise - 26-27 - Kit adopció IA per a direccions de centre]]
+- [[IC10-1713-Projecte aventura per Mothership TTRPG]]
+- [[IC10-1713-Projecte OnePage RPG]]
