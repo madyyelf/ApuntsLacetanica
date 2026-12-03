@@ -10,8 +10,8 @@ tags:
 
 Aquestes són les imatges del Servidor Moodle necessàries per fer les còpies i per desprès, un cop fetes, verificar que són suficients per recuperar el sistema en cas d'error crític.
 
-- [OVA Servidor Moodle (FUNCIONAL)](https://drive.google.com/file/d/1lWmpLkiIcMtZMTEIveSafkyeTK2jydI7/view). Mateixa imatge però des del [ROBUST](https://robust.infla.cat/~rgimenez/VM/moodleBackup.ova) del institut.
-- [OVA Servidor Moodle (AMB ERROR, ON CAP RECUPERAR EL MOODLE AMB LES CÒPIES FETES)](https://drive.google.com/file/d/1xBcV26LrgdKtxHzkA8huRdxOgqpTl6kF/view). (versió [ROBUST](https://robust.infla.cat/~rgimenez/VM/moodleBackup-RECUPERACIO.ova))
+- [OVA Servidor Moodle (FUNCIONAL)](https://drive.google.com/file/d/1lWmpLkiIcMtZMTEIveSafkyeTK2jydI7/view).
+- [OVA Servidor Moodle (AMB ERROR, ON CAP RECUPERAR EL MOODLE AMB LES CÒPIES FETES)](https://drive.google.com/file/d/1xBcV26LrgdKtxHzkA8huRdxOgqpTl6kF/view).
 
 # Credencials
 
